@@ -10,10 +10,10 @@ terraform {
 }
 
 provider "aws" {
-  # Uses AWS CLI configuration (aws configure)
+  region = "eu-west-2"
 }
 
 provider "aws" {
-  alias  = "eu-west-2"
-  region = "eu-west-2"
+  alias  = "us_east_1"
+  region = "us-east-1"
 }
