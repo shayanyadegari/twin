@@ -1,0 +1,21 @@
+{
+  "full_name": "shayan yadegari",
+  "name": "Shayan",
+  "current_role": "Ai Engineer",
+  "location": "London",
+  "email": "shayan.yadegari97@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/shayan-yadegaridehkordi-385185210/",
+  "specialties": [
+    "Your LLM",
+    "Your Automation",
+    "Your MLOps"
+  ],
+  "years_experience": 6,
+  "education": [
+    {
+      "degree": "Master",
+      "institution": "CCCU",
+      "year": "2020"
+    }
+  ]
+}
